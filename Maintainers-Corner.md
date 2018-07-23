@@ -27,6 +27,7 @@ $ git push origin melodic-devel
 ```
 
 ## Running SNS Docker container locally
+This example uses `melodic`, but you can substitute it for any ROS distro accordingly.
 ```
 $ cd ~/ros_ws/src/sns_ik
 $ git checkout melodic-devel
