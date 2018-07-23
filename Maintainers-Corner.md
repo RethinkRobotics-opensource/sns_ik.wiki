@@ -3,7 +3,7 @@ This page is intended as a reference for maintainers
 ## Maintaining Branches Across ROS Distros
 Current Mainline branch: `indigo-devel`
 1) Pull requests should always target the Mainline branch, unless the change is distribution specific.
-2) Immediately after a pull request is merged, git pull the resulting commit down locally into the current mainline branch
+2) Immediately after a pull request is merged, git pull the resulting commit down into your local mainline branch
 
 ```$ git pull origin indigo-devel```
 
@@ -15,8 +15,14 @@ $ git checkout melodic-devel
 $ git cherry-pick -x abcdef
 ```
 where commit hash of the merged pull request is `abcdef`
-
-## Releasing Via Bloom
+4) Test the cherry picked commits in their respective branches by running a build in Docker locally (see the next section for details)
+5) Once tested, push the updated branches back to the remote ROS branches
+```
+$ git checkout kinetic-devel 
+$ git push origin kinetic-devel
+$ git checkout melodic-devel
+$ git push origin melodic-devel
+```
 
 ## Running SNS Docker container locally
 ```
@@ -38,4 +44,4 @@ with the options meaning
 `/bin/bash` pops you into a bash shell when you enter the container
 
 
-
+## Releasing Via Bloom
