@@ -18,9 +18,10 @@ where commit hash of the merged pull request is `abcdef`
 
 ## Releasing Via Bloom
 
-## Running Melodic SNS Docker container locally
+## Running SNS Docker container locally
 ```
 $ cd ~/ros_ws/src/sns_ik
+$ git checkout melodic-devel
 $ docker run --name=sns-ik-melodic -it -v `pwd`:/root/ws_sns_ik/src/sns_ik rethinkroboticsopensource/sns-ik:melodic-ci-shadow-fixed /bin/bash
 ```
 
