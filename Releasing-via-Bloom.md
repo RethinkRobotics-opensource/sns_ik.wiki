@@ -1,1 +1,0 @@
-This page is intended as a reference for maintainers
