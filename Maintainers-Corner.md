@@ -15,7 +15,9 @@ $ git checkout melodic-devel
 $ git cherry-pick -x abcdef
 ```
 where commit hash of the merged pull request is `abcdef`
+
 4) Test the cherry picked commits in their respective branches by running a build in Docker locally (see the next section for details)
+
 5) Once tested, push the updated branches back to the remote ROS branches
 ```
 $ git checkout kinetic-devel 
