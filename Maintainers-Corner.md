@@ -18,4 +18,23 @@ where commit hash of the merged pull request is `abcdef`
 
 ## Releasing Via Bloom
 
+## Running a container locally in Docker
+```
+$ cd ~/ros_ws/src/sns_ik
+$ docker run --name=sns-ik-melodic -it -v `pwd`:/root/ws_sns_ik/src/sns_ik rethinkroboticsopensource/sns-ik:melodic-ci-shadow-fixed /bin/bash
+```
+
+with the options meaning
+
+`--name=sns-ik-melodic` is naming your current instance
+
+`-it` will give you an interactive session
+
+```-v `pwd`:/root/ws_sns_ik/src/sns_ik``` will bind your current sns_ik git checkout directory into the container
+
+`rethinkroboticsopensource/sns-ik:melodic-ci-shadow-fixed` is the docker hub melodic image for sns-ik shadow fixed
+
+`/bin/bash` pops you into a bash shell when you enter the container
+
+
 
